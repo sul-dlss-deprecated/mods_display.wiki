@@ -16,10 +16,12 @@ class ModsDisplayModel
   end
 end
 ```
+
 4. let's say the MODS xml is in a var called mods_xml:
 ```
 mm = ModsDisplayModel.new(mods_xml)
 ```
+
 5. now you can access stuff like this:
 ```
 mm.render_mods_display(mm).imprint
